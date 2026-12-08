@@ -1,0 +1,17 @@
+# Backend
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.env
+data/
+*.db
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

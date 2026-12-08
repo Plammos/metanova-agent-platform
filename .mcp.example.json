@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "openai-scientist": {
+      "command": "python",
+      "args": ["mcp-servers/openai-scientist/server.py"],
+      "env": {
+        "OPENAI_API_KEY": "<your-openai-api-key>",
+        "METANOVA_API_URL": "http://localhost:8000"
+      }
+    }
+  }
+}

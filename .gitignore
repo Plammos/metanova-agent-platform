@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.mcp.json
+*.pem
+*.key
+
+# Local data, databases and logs
+data/
+*.db
+*.db-wal
+*.db-journal
+*.log
+logs/
+credit_balance.json
+.monitor.pid
+.pids
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+coverage/
+.coverage
+
+# IDE / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
